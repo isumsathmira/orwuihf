@@ -38,18 +38,18 @@ if answer_2 == "print" or answer_2 == "print()":
 else:
     print("Wrong! The correct answer is print.\n")
 
-# Question 3
-print("Question 3: What does 'CPU' stand for?")
-answer_3 = input("Your answer: ").strip().lower()
-while answer_3 == "":
+# Question 4
+print("Question 4: Which platform is used to host Git repositories online?")
+answer_4 = input("Your answer: ").strip().lower()
+while answer_4 == "":
     print("Please type an answer.")
-    answer_3 = input("Your answer: ").strip().lower()
+    answer_4 = input("Your answer: ").strip().lower()
 
-if answer_3 == "central processing unit":
+if answer_4 == "github":
     print("Correct!\n")
     score += 1
 else:
-    print("Wrong! The correct answer is Central Processing Unit.\n")
+    print("Wrong! The correct answer is GitHub.\n")
 
 print("====================================")
 print(f"Quiz Completed, {player_name}!")
